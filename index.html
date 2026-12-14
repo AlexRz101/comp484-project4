@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSUN Map Quiz</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>How well do you know CSUN?</h1>
+    <div class="stats">
+      <span>Score <b id="score">0/5</b></span>
+      <span>Time <b id="time">0.0s</b></span>
+      <span>Best <b id="best">none yet</b></span>
+    </div>
+  </header>
+
+  <main>
+    <div id="map"></div>
+    <aside>
+      <p id="prompt" aria-live="polite">Loading the map...</p>
+      <button id="start" type="button" disabled>Start game</button>
+      <ol id="log"></ol>
+    </aside>
+  </main>
+
+  <!-- jQuery, your API key, then the game (which loads Google Maps) -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

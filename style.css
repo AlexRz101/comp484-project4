@@ -1,0 +1,81 @@
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 1100px;
+  padding: 16px;
+  font-family: Barlow, Arial, sans-serif;
+  color: #1f1a1b;
+  background: #f3f4f6;
+}
+
+/* ---------- Header and stats ---------- */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  color: #fff;
+  background: #a80532;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+}
+
+/* ---------- Map and side panel ---------- */
+main {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#map {
+  flex: 3 1 480px;
+  height: 580px;
+}
+
+aside {
+  flex: 1 1 240px;
+  padding: 20px;
+  background: #fff;
+}
+
+#prompt {
+  margin-top: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+button {
+  padding: 10px 18px;
+  font: 600 1rem Barlow, Arial, sans-serif;
+  color: #fff;
+  background: #a80532;
+  border: 0;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* ---------- Answer log ---------- */
+.correct {
+  color: #157a32;
+}
+
+.wrong {
+  color: #c62828;
+}
